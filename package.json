@@ -32,11 +32,11 @@
 		"typegen": "wrangler types worker-runtime.d.ts --config wrangler.example.toml --include-env=false"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"@types/node": "^26.6.5",
 		"node-addon-api": "^8.9.2",
 		"node-gyp": "^13.1.0",
-		"prettier": "3.10.1",
+		"prettier": "3.10.2",
 		"typescript": "^7.0.2",
 		"wrangler": "^4.151.1"
 	}
